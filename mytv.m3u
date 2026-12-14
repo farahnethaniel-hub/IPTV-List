@@ -1,40 +1,49 @@
 #EXTM3U
 
-#EXTINF:-1,MBC 1
-http://79.76.115.209:8080/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 tvg-id="Kan11.il" group-title="ישראלי",כאן 11
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 
-#EXTINF:-1,MBC 3
-http://79.76.115.209:8080/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="Keshet12.il" group-title="ישראלי",קשת 12
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
 
-#EXTINF:-1,MBC 4
-http://79.76.115.209:8080/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-id="Reshet13.il" group-title="ישראלי",רשת 13
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
 
-#EXTINF:-1,MBC 5
-http://79.76.115.209:8080/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-id="Now14.il" group-title="ישראלי",ערוץ 14
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 
-#EXTINF:-1,LBC
-http://79.76.115.209:8080/proxy?url=https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="Hidabroot.il" group-title="ישראלי",הידברות
+https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
 
-#EXTINF:-1,MBC Drama
-http://79.76.115.209:8080/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 tvg-id="Makan33.il" group-title="ערבית",مكان 33 Makan
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 
-#EXTINF:-1,Makan 33
-http://79.76.115.209:8080/proxy?url=https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="HalaTV.il" group-title="ערבית",Hala TV هلا
+https://stream.panet.com/edge/halaTV/playlist.m3u8
 
-#EXTINF:-1,Al Jadeed
-http://79.76.115.209:8080/proxy?url=http://185.9.2.18/chid_391/mono.m3u8
+#EXTINF:-1 tvg-id="MBC1.ae" group-title="MBC",MBC 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
 
-#EXTINF:-1,MTV Lebanon
-http://79.76.115.209:8080/proxy?url=https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae" group-title="MBC",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 
-#EXTINF:-1,Channel 14
-http://79.76.115.209:8080/proxy?url=https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MBC4.ae" group-title="MBC",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 
-#EXTINF:-1,Hidabroot
-http://79.76.115.209:8080/proxy?url=https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
+#EXTINF:-1 tvg-id="MBC5.ae" group-title="MBC",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 
-#EXTINF:-1,Hala TV
-http://79.76.115.209:8080/proxy?url=https://stream.panet.com/edge/halaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCDrama.ae" group-title="MBC",MBC Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
 
-#EXTINF:-1,Zee Alwan
-http://79.76.115.209:8080/proxy?url=https://tgn.bozztv.com/gin-dvrfl05/ga-zeealwan/index.m3u8
+#EXTINF:-1 tvg-id="LBC.lb" group-title="לבנון",LBC
+http://185.9.2.18/chid_327/index.m3u8
+
+#EXTINF:-1 tvg-id="LBCInternational.lb" group-title="לבנון",LBC International
+http://185.9.2.18/chid_521/index.m3u8
+
+#EXTINF:-1 tvg-id="AlJadeed.lb" group-title="לבנון",Al Jadeed الجديد
+http://185.9.2.18/chid_391/mono.m3u8
+
+#EXTINF:-1 tvg-id="MTVLebanon.lb" group-title="לבנון",MTV Lebanon
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8

@@ -1,49 +1,61 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-chno="1" tvg-id="Kan11.il" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="القنوات",كان 11
-https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="1" tvg-id="Althania.sy" group-title="القنوات",سوريا 2
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Keshet12.il" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="القنوات",القناة 12
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-id="LanaTV.lb" tvg-logo="https://i.imgur.com/xPoycVY.png" group-title="القنوات",لنا
+https://cdn.streamlane.tv/hls/ltv/master.m3u8
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Channel13.il" tvg-logo="https://i.imgur.com/eFM3bTq.png" group-title="القنوات",القناة 13
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="4" tvg-id="Now14.il" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="القنوات",القناة 14
-https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="5" tvg-id="Hidabroot.il" tvg-logo="https://i.imgur.com/CTH4Hu2.png" group-title="القنوات",هيدبروت
-https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="6" tvg-id="Makan33.il" tvg-logo="https://i.imgur.com/RVtQTed.png" group-title="القنوات",مكان 33
-https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="7" tvg-id="HalaTV.il" tvg-logo="https://i.imgur.com/028M4Ew.png" group-title="القنوات",قناة هلا
-https://stream.panet.com/edge/halaTV/playlist.m3u8
-
-#EXTINF:-1 tvg-chno="8" tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="القنوات",إم بي سي 1
-http://92.5.62.77/ch/mbc1.m3u8?k=2BgY6RbFW0ODz989
-
-#EXTINF:-1 tvg-chno="9" tvg-id="MBC3.ae" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="القنوات",إم بي سي 3
-http://92.5.62.77/ch/mbc3.m3u8?k=2BgY6RbFW0ODz989
-
-#EXTINF:-1 tvg-chno="10" tvg-id="MBC4.ae" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="القنوات",إم بي سي 4
-http://92.5.62.77/ch/mbc4.m3u8?k=2BgY6RbFW0ODz989
-
-#EXTINF:-1 tvg-chno="11" tvg-id="MBC5.ae" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="القنوات",إم بي سي 5
-http://92.5.62.77/ch/mbc5.m3u8?k=2BgY6RbFW0ODz989
-
-#EXTINF:-1 tvg-chno="12" tvg-id="MBCDrama.ae" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="القنوات",إم بي سي دراما
-http://92.5.62.77/ch/mbcdrama.m3u8?k=2BgY6RbFW0ODz989
-
-#EXTINF:-1 tvg-chno="13" tvg-id="LBC.lb" tvg-logo="https://i.imgur.com/x6AzQro.png" group-title="القنوات",إل بي سي
-http://185.9.2.18/chid_327/index.m3u8
-
-#EXTINF:-1 tvg-chno="14" tvg-id="LBCInternational.lb" tvg-logo="https://i.imgur.com/h26xtUv.png" group-title="القنوات",إل بي سي الدولية
-http://185.9.2.18/chid_521/index.m3u8
-
-#EXTINF:-1 tvg-chno="15" tvg-id="AlJadeed.lb" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="القنوات",الجديد
+#EXTINF:-1 tvg-chno="3" tvg-id="AlJadeed.lb" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="القنوات",الجديد
 http://185.9.2.18/chid_391/mono.m3u8
 
-#EXTINF:-1 tvg-chno="16" tvg-id="MTVLebanon.lb" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="القنوات",إم تي في لبنان
+#EXTINF:-1 tvg-chno="4" tvg-id="MTVLebanon.lb" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="القنوات",إم تي في لبنان
 http://92.5.62.77/ch/mtvleb.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="5" tvg-id="OTV.lb" tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="القنوات",أو تي في
+http://92.5.62.77/ch/otv.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="6" tvg-id="TeleLiban.lb" tvg-logo="https://i.imgur.com/5VPYxJi.png" group-title="القنوات",تلفزيون لبنان
+http://92.5.62.77/ch/teleliban.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="7" tvg-id="LBC.lb" tvg-logo="https://i.imgur.com/x6AzQro.png" group-title="القنوات",إل بي سي
+http://185.9.2.18/chid_327/index.m3u8
+
+#EXTINF:-1 tvg-chno="8" tvg-id="Makan33.il" tvg-logo="https://i.imgur.com/RVtQTed.png" group-title="القنوات",مكان 33
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="9" tvg-id="Keshet12.il" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="القنوات",القناة 12
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="10" tvg-id="Channel13.il" tvg-logo="https://i.imgur.com/eFM3bTq.png" group-title="القنوات",القناة 13
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="11" tvg-id="Now14.il" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="القنوات",القناة 14
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="12" tvg-id="Hidabroot.il" tvg-logo="https://i.imgur.com/CTH4Hu2.png" group-title="القنوات",هيدبروت
+https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="13" tvg-id="MBC1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="القنوات",إم بي سي 1
+http://92.5.62.77/ch/mbc1.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="14" tvg-id="MBC3.ae" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="القنوات",إم بي سي 3
+http://92.5.62.77/ch/mbc3.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="15" tvg-id="MBC4.ae" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="القنوات",إم بي سي 4
+http://92.5.62.77/ch/mbc4.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="16" tvg-id="MBC5.ae" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="القنوات",إم بي سي 5
+http://92.5.62.77/ch/mbc5.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="17" tvg-id="MBCDrama.ae" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="القنوات",إم بي سي دراما
+http://92.5.62.77/ch/mbcdrama.m3u8?k=2BgY6RbFW0ODz989
+
+#EXTINF:-1 tvg-chno="18" tvg-id="Kan11.il" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="القنوات",كان 11
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="19" tvg-id="HalaTV.il" tvg-logo="https://i.imgur.com/028M4Ew.png" group-title="القنوات",قناة هلا
+https://stream.panet.com/edge/halaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="20" tvg-id="LBCInternational.lb" tvg-logo="https://i.imgur.com/h26xtUv.png" group-title="القنوات",إل بي سي الدولية
+http://185.9.2.18/chid_521/index.m3u8
